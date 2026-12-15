@@ -10,7 +10,7 @@ tags:
 
 I'm working through a nine-lesson path on Flutter animations, from implicit widgets up to physics, `CustomPainter`, and Rive/Lottie. Each lesson has a few core ideas, one runnable example, and three exercises that get harder. I'm going one lesson per sitting and not moving on until the exercises are done.
 
-My [[posts/daily-tarot-onboarding|Daily Tarot onboarding screen]] already uses staggered animations, so part of the goal is to understand properly what I hacked together there.
+My Daily Tarot onboarding screen already uses staggered animations, so part of the goal is to understand properly what I hacked together there.
 
 > [!note] Rule of thumb for the whole course
 > Reach for the simplest tool that works: an implicit widget first, then a `TweenAnimationBuilder`, and only then an `AnimationController`.
