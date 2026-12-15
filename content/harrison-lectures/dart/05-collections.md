@@ -151,4 +151,4 @@ var scores = {'국어': 85, '영어': 92, '수학': 78};
 
 ---
 
-[[harrison-lectures/04-functions|← 4강]] · 다음 강의: [[harrison-lectures/06-classes|6강. 클래스 →]]
+[[harrison-lectures/dart/04-functions|← 4강]] · 다음 강의: [[harrison-lectures/dart/06-classes|6강. 클래스 →]]

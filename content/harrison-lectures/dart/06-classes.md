@@ -192,4 +192,4 @@ class Counter {
 
 ---
 
-[[harrison-lectures/05-collections|← 5강]] · 다음 강의: [[harrison-lectures/07-async|7강. 비동기 →]]
+[[harrison-lectures/dart/05-collections|← 5강]] · 다음 강의: [[harrison-lectures/dart/07-async|7강. 비동기 →]]

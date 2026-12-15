@@ -20,7 +20,7 @@ Latest note (in Korean): [[learning/competition/index|요즘 공부하는 거 (�
 
 ## 📚 해리슨의 강의
 
-A beginner Dart course I wrote (in Korean) for my 후배s: [[harrison-lectures/index|해리슨의 강의: Dart 기초]]
+Beginner Dart and Flutter lessons I wrote (in Korean) for my 후배s: [[harrison-lectures/index|해리슨의 강의]]
 
 ## 🧭 What I write about
 

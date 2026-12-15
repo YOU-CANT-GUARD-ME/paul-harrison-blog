@@ -142,4 +142,4 @@ void main() {
 
 ---
 
-[[harrison-lectures/01-getting-started|← 1강]] · 다음 강의: [[harrison-lectures/03-control-flow|3강. 조건문과 반복문 →]]
+[[harrison-lectures/dart/01-getting-started|← 1강]] · 다음 강의: [[harrison-lectures/dart/03-control-flow|3강. 조건문과 반복문 →]]

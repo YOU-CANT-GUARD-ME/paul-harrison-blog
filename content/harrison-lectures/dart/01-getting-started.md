@@ -96,4 +96,4 @@ void main() {
 
 ---
 
-다음 강의: [[harrison-lectures/02-variables|2강. 변수와 타입 →]]
+다음 강의: [[harrison-lectures/dart/02-variables|2강. 변수와 타입 →]]

@@ -123,4 +123,4 @@ Future.delayed(Duration(milliseconds: 300), () {
 
 다음 단계로는 [Flutter 공식 문서](https://docs.flutter.dev/get-started)를 따라 첫 앱을 만들어 보세요. 막히면 언제든 물어보고요!
 
-[[harrison-lectures/06-classes|← 6강]] · [[harrison-lectures/index|강의 목록으로]]
+[[harrison-lectures/dart/06-classes|← 6강]] · [[harrison-lectures/dart/index|Dart강의 목록으로]]

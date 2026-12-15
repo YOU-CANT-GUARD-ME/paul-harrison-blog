@@ -160,4 +160,4 @@ void main() {
 
 ---
 
-[[harrison-lectures/03-control-flow|← 3강]] · 다음 강의: [[harrison-lectures/05-collections|5강. 컬렉션 →]]
+[[harrison-lectures/dart/03-control-flow|← 3강]] · 다음 강의: [[harrison-lectures/dart/05-collections|5강. 컬렉션 →]]

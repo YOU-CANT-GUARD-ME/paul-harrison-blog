@@ -189,4 +189,4 @@ void main() {
 
 ---
 
-[[harrison-lectures/02-variables|← 2강]] · 다음 강의: [[harrison-lectures/04-functions|4강. 함수 →]]
+[[harrison-lectures/dart/02-variables|← 2강]] · 다음 강의: [[harrison-lectures/dart/04-functions|4강. 함수 →]]
