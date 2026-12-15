@@ -96,6 +96,6 @@ class _DetailPageState extends State<DetailPage> {
 
 ## 그 다음
 
-지금은 `post["title"]` 이렇게 글자로 꺼내는 대신 `Post`라는 클래스 만들어서 `Post.fromJson`으로 바꾸는 거 하는 중. 그러면 `post.title`로 쓸 수 있고 오타 나면 바로 빨간 줄 뜬다. 이것도 이해되면 4번으로 올릴 예정.
+지금은 `post["title"]` 이렇게 글자로 꺼내고 있는데, 다음엔 이걸 `post.title`로 바꾼다.
 
-이전: [[learning/competition/a-module/02-listview|2. 리스트를 ListView로]]
+이전: [[learning/competition/a-module/02-listview|2. 리스트를 ListView로]] · 다음: [[learning/competition/a-module/04-model|4. 모델 클래스 (fromJson)]]

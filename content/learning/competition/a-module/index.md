@@ -14,6 +14,7 @@ A과제 준비하면서 공부한 거 하나씩 정리해 두는 곳. 나중에 
 1. [[learning/competition/a-module/01-get-json|1. GET + JSON]]: 서버에서 글 하나 받아와서 화면에 띄우기
 2. [[learning/competition/a-module/02-listview|2. 리스트를 ListView로]]: 글 100개 받아와서 목록으로 보여주기
 3. [[learning/competition/a-module/03-detail|3. 상세 화면]]: 목록에서 누르면 그 글만 따로 보여주기
+4. [[learning/competition/a-module/04-model|4. 모델 클래스 (fromJson)]]: `post["title"]` 대신 `post.title`로 쓰기
 
 순서대로 보는 게 좋다. 뒤에 거가 앞에 거를 그대로 쓴다.
 
