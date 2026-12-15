@@ -13,6 +13,8 @@ tags:
 
 ## A과제: 서버에서 데이터 받아오기
 
+(하나씩 따로 정리한 건 여기: [[learning/competition/a-module/index|A 모듈 준비]])
+
 처음엔 A가 백엔드 만드는 건 줄 알았다. 근데 아니었음. 서버는 이미 있고, 내 앱이 그 서버한테 말 거는 걸 만드는 거였다.
 
 연습은 jsonplaceholder라는 연습용 서버로 하고 있다. http 패키지로 `posts/1` 같은 주소에 요청하면 글 하나가 JSON으로 온다.

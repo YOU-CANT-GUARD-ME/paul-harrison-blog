@@ -16,7 +16,7 @@ Welcome to my corner of the internet. This is where I write about what I'm build
 
 **Flutter animations**: a nine-lesson path from implicit animations to physics, `CustomPainter`, and Rive/Lottie. I'm on lesson 1 (implicit animations). Follow along: [[learning/flutter-animations|Now learning: Flutter animations]]
 
-Latest note (in Korean): [[learning/module-a-study|요즘 공부하는 거 (기능경기대회 준비)]]
+Latest note (in Korean): [[learning/competition/index|요즘 공부하는 거 (기능경기대회 준비)]]
 
 ## 📚 해리슨의 강의
 

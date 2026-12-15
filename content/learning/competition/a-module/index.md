@@ -1,0 +1,27 @@
+---
+title: A 모듈 준비
+description: A과제(서버 통신) 공부한 거 순서대로 정리
+date: 2026-12-15
+tags:
+  - flutter
+  - learning
+---
+
+A과제 준비하면서 공부한 거 하나씩 정리해 두는 곳. 나중에 까먹으면 여기 와서 다시 보려고 만들었다.
+
+연습용 서버는 전부 jsonplaceholder(https://jsonplaceholder.typicode.com) 쓰고 있다.
+
+1. [[learning/competition/a-module/01-get-json|1. GET + JSON]]: 서버에서 글 하나 받아와서 화면에 띄우기
+2. [[learning/competition/a-module/02-listview|2. 리스트를 ListView로]]: 글 100개 받아와서 목록으로 보여주기
+3. [[learning/competition/a-module/03-detail|3. 상세 화면]]: 목록에서 누르면 그 글만 따로 보여주기
+
+순서대로 보는 게 좋다. 뒤에 거가 앞에 거를 그대로 쓴다.
+
+시작하기 전에 해야 되는 거 두 개:
+
+- `pubspec.yaml`에 http 패키지 추가 (`flutter pub add http`)
+- 안드로이드는 `AndroidManifest.xml`에 인터넷 권한 넣기. 이거 안 하면 실제 폰에서 아무것도 안 온다.
+
+```xml
+<uses-permission android:name="android.permission.INTERNET"/>
+```

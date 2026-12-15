@@ -32,4 +32,4 @@ tags:
 
 ## 다 끝나면?
 
-7강까지 끝내면 Flutter 코드를 읽을 준비가 된 거예요. 제가 요즘 공부하는 것도 정리해 뒀으니 궁금하면 보세요: [[learning/module-a-study|요즘 공부하는 거]]
+7강까지 끝내면 Flutter 코드를 읽을 준비가 된 거예요. 제가 요즘 공부하는 것도 정리해 뒀으니 궁금하면 보세요: [[learning/competition/index|요즘 공부하는 거]]
