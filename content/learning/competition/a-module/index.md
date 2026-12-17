@@ -16,6 +16,8 @@ A과제 준비하면서 공부한 거 하나씩 정리해 두는 곳. 나중에 
 3. [[learning/competition/a-module/03-detail|3. 상세 화면]]: 목록에서 누르면 그 글만 따로 보여주기
 4. [[learning/competition/a-module/04-model|4. 모델 클래스 (fromJson)]]: `post["title"]` 대신 `post.title`로 쓰기
 5. [[learning/competition/a-module/05-loading-error|5. 로딩 / 에러 / 빈 화면]]: 인터넷 끊겨도 안 멈추게, 다시 시도 버튼
+6. [[learning/competition/a-module/06-search|6. 검색]]: 제목으로 검색해서 목록 걸러내기
+7. [[learning/competition/a-module/07-login|7. 로그인 + 토큰]]: POST로 로그인하고 토큰으로 내 정보 가져오기
 
 순서대로 보는 게 좋다. 뒤에 거가 앞에 거를 그대로 쓴다.
 

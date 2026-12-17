@@ -179,4 +179,4 @@ buildBody는 목록 페이지랑 거의 같고 마지막만 `if (post == null) r
 
 이번 거는 새로운 위젯은 거의 없고 "언제 뭘 보여줄지" 순서 정하는 게 전부였다. 근데 이거 안 하면 앱이 진짜 쉽게 멈춰 보인다. 다음부터 서버 통신하는 페이지는 무조건 이 세 개(isLoading, error, buildBody)부터 깔고 시작하려고 한다.
 
-이전: [[learning/competition/a-module/04-model|4. 모델 클래스 (fromJson)]]
+이전: [[learning/competition/a-module/04-model|4. 모델 클래스 (fromJson)]] · 다음: [[learning/competition/a-module/06-search|6. 검색]]
