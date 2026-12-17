@@ -15,6 +15,7 @@ A과제 준비하면서 공부한 거 하나씩 정리해 두는 곳. 나중에 
 2. [[learning/competition/a-module/02-listview|2. 리스트를 ListView로]]: 글 100개 받아와서 목록으로 보여주기
 3. [[learning/competition/a-module/03-detail|3. 상세 화면]]: 목록에서 누르면 그 글만 따로 보여주기
 4. [[learning/competition/a-module/04-model|4. 모델 클래스 (fromJson)]]: `post["title"]` 대신 `post.title`로 쓰기
+5. [[learning/competition/a-module/05-loading-error|5. 로딩 / 에러 / 빈 화면]]: 인터넷 끊겨도 안 멈추게, 다시 시도 버튼
 
 순서대로 보는 게 좋다. 뒤에 거가 앞에 거를 그대로 쓴다.
 

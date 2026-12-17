@@ -133,4 +133,4 @@ Widget build(BuildContext context) {
 
 마지막엔 fromJson 전 코드에서 시작해서 처음부터 다시 바꿔봤다. fromJson 부분 딱 한 번만 보고 나머지는 혼자 했다. 이제 좀 알 것 같다.
 
-이전: [[learning/competition/a-module/03-detail|3. 상세 화면]]
+이전: [[learning/competition/a-module/03-detail|3. 상세 화면]] · 다음: [[learning/competition/a-module/05-loading-error|5. 로딩 / 에러 / 빈 화면]]
