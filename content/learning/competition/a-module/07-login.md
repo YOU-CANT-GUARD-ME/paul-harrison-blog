@@ -138,4 +138,4 @@ Future<void> loadMe() async {
 
 아직 손에 안 익었다. 내일 한 번 더 기억으로 써볼 거다.
 
-이전: [[learning/competition/a-module/06-search|6. 검색]]
+이전: [[learning/competition/a-module/06-search|6. 검색]] · 다음: [[learning/competition/a-module/08-crud|8. 추가 / 삭제 / 수정 (CRUD)]]
