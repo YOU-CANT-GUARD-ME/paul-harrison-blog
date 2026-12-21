@@ -19,6 +19,7 @@ A과제 준비하면서 공부한 거 하나씩 정리해 두는 곳. 나중에 
 6. [[learning/competition/a-module/06-search|6. 검색]]: 제목으로 검색해서 목록 걸러내기
 7. [[learning/competition/a-module/07-login|7. 로그인 + 토큰]]: POST로 로그인하고 토큰으로 내 정보 가져오기
 8. [[learning/competition/a-module/08-crud|8. 추가 / 삭제 / 수정 (CRUD)]]: 글 추가(POST), 삭제(DELETE), 수정(PUT)
+9. [[learning/competition/a-module/09-save-login|9. 로그인 저장 (SharedPreferences)]]: 앱 껐다 켜도 로그인 유지, 로그아웃
 
 순서대로 보는 게 좋다. 뒤에 거가 앞에 거를 그대로 쓴다.
 

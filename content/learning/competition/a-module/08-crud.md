@@ -161,4 +161,4 @@ PUT은 POST랑 거의 같은데 주소에 몇 번 글인지 들어간다. 그리
 
 12월 18일에 배우고 19일에 화면 전체를 기억으로 다시 만들었다. 수정 부분은 빈칸 채우기 도움 받았는데 나머지는 혼자 했다.
 
-이전: [[learning/competition/a-module/07-login|7. 로그인 + 토큰]]
+이전: [[learning/competition/a-module/07-login|7. 로그인 + 토큰]] · 다음: [[learning/competition/a-module/09-save-login|9. 로그인 저장 (SharedPreferences)]]
