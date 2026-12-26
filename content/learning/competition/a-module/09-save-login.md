@@ -147,3 +147,5 @@ actions: [
 다음엔 9번도 기억으로 다시 써볼 거다.
 
 이전: [[learning/competition/a-module/08-crud|8. 추가 / 삭제 / 수정 (CRUD)]]
+
+다음: [[learning/competition/a-module/10-vinyl-login-signup|10. 실전 과제: Vinyl Groove 로그인 / 회원가입]]
