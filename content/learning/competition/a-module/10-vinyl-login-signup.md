@@ -87,4 +87,4 @@ Checkbox(
 - 페이지 넘어가면 하얀 화면이 뜬 적 있음. 이름 같은 SignupScreen이 다른 파일에 있어서 import가 엉뚱하게 잡힌 것 같다. **import 줄 확인**
 - 아직 남은 거: 회원가입 입력 확인 + 서버 보내기, 오타 "입력해주세여", 두 번째 칸 이름 "비밀번호 확인"
 
-이전: [[learning/competition/a-module/09-save-login|9. 로그인 저장 (SharedPreferences)]]
+이전: [[learning/competition/a-module/09-save-login|9. 로그인 저장 (SharedPreferences)]] · 다음: [[learning/competition/a-module/11-vinyl-home-explore|11. 실전 과제: Vinyl Groove 홈 / 탐색]]
