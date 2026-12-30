@@ -156,6 +156,6 @@ Expanded(
 
 ## 아직 남은 거
 
-가격 슬라이더, 필터 초기화, 접기/펼치기, 무한 스크롤, 상세 화면.
+무한 스크롤. (가격 슬라이더, 필터 초기화, 접기/펼치기는 코드 넣음. 상세는 [[learning/competition/a-module/12-vinyl-detail|12번]])
 
-이전: [[learning/competition/a-module/10-vinyl-login-signup|10. 실전 과제: Vinyl Groove 로그인 / 회원가입]]
+이전: [[learning/competition/a-module/10-vinyl-login-signup|10. 실전 과제: Vinyl Groove 로그인 / 회원가입]] · 다음: [[learning/competition/a-module/12-vinyl-detail|12. 실전 과제: Vinyl Groove 상세]]

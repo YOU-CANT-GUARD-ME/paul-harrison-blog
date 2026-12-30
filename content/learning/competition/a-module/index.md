@@ -22,6 +22,7 @@ A과제 준비하면서 공부한 거 하나씩 정리해 두는 곳. 나중에 
 9. [[learning/competition/a-module/09-save-login|9. 로그인 저장 (SharedPreferences)]]: 앱 껐다 켜도 로그인 유지, 로그아웃
 10. [[learning/competition/a-module/10-vinyl-login-signup|10. 실전 과제: Vinyl Groove 로그인 / 회원가입]]: 2026 전국대회 과제 화면 만들어 보기
 11. [[learning/competition/a-module/11-vinyl-home-explore|11. 실전 과제: Vinyl Groove 홈 / 탐색]]: 아래 바, 탭 정렬, 검색 + 필터 + 그리드
+12. [[learning/competition/a-module/12-vinyl-detail|12. 실전 과제: Vinyl Groove 상세]]: id로 받아오기, 코드를 Map으로 글자 바꾸기
 
 순서대로 보는 게 좋다. 뒤에 거가 앞에 거를 그대로 쓴다.
 
