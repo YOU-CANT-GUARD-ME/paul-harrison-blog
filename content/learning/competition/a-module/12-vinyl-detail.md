@@ -9,7 +9,7 @@ tags:
 
 > 앨범 카드 누르면 id 넘겨서 상세 화면 열고, 상세 화면이 `/products/{id}`로 직접 받아오기.
 
-![상세](./images/vinyl-detail.png)
+![상세](./images/vinyl-detail-small.png)
 
 ## 핵심 개념
 
